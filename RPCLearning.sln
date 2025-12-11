@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RPCClient", "RPCClient\RPCClient.csproj", "{9504EE9D-8B32-4F3E-A7EA-7E8A6CA08B3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GrpcGreeter", "GrpcGreeter\GrpcGreeter.csproj", "{65664E67-D8FD-4131-A8B7-212724F4DC68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9504EE9D-8B32-4F3E-A7EA-7E8A6CA08B3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9504EE9D-8B32-4F3E-A7EA-7E8A6CA08B3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9504EE9D-8B32-4F3E-A7EA-7E8A6CA08B3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9504EE9D-8B32-4F3E-A7EA-7E8A6CA08B3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65664E67-D8FD-4131-A8B7-212724F4DC68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65664E67-D8FD-4131-A8B7-212724F4DC68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65664E67-D8FD-4131-A8B7-212724F4DC68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65664E67-D8FD-4131-A8B7-212724F4DC68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

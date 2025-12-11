@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+option csharp_namespace = "GrpcGreeter";
+
+package greet;
+
+// The greeting service definition.
+service Weather {
+  // Sends a greeting
+  rpc GetWeather (WeatherRequest) returns (WeatherReply);
+
+  // Server streaming
+  rpc GetMultiDaysWeather (MultiDaysWeather) returns (stream WeatherReply);
+}
+
+// The request message containing the user's name.
+message WeatherRequest {
+  string city = 1;
+}
+
+// The response message containing the greetings.
+message WeatherReply {
+  string city = 1;
+  string weather = 2;
+  float degree = 3;
+}
+
+message MultiDaysWeather {
+  int32 days = 1;
+  string city = 2;
+}
